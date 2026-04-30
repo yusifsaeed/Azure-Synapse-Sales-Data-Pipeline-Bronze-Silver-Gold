@@ -13,7 +13,7 @@ The final outputs are visualized using Power BI Desktop.
 ### 📸 Architecture Diagram
 ![Architecture](images/1.png)
 
----
+----
 
 ## 🥉 Bronze Layer (Raw Data)
 
