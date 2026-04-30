@@ -118,7 +118,8 @@ The Gold layer is connected to Power BI Desktop for visualization and reporting.
 - Store Performance Insights
 
 ### 📸 Dashboard Preview
-![Dashboard](images/5.png)
+![Dashboard](images/5.jpg)
+
 
 ---
 
@@ -145,11 +146,3 @@ The Gold layer is connected to Power BI Desktop for visualization and reporting.
 This project is managed using GitHub.
 
 ---
-
-## ⚡ Important Notes
-- Keep image names simple (no spaces, commas, or special characters)
-- All images must be inside `/images` folder
-- Use `.png` or `.jpg` formats only
-- Ensure image paths match exactly with filenames in repository
-
-## 📁 Project Structure
